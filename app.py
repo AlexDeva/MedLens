@@ -32,7 +32,7 @@ with st.container(border=True):
     with st.form("medicine_search", border=False):
         drug_query = st.text_input(
             "Medicine or active ingredient",
-            placeholder="e.g., Paracetamol, Crocin, Amlodipine, Metformin, Metoprolol",
+            placeholder="e.g., Paracetamol, Vicks, Amlodipine, Metformin, Metoprolol",
         )
         submitted = st.form_submit_button(
             "Review medicine",
